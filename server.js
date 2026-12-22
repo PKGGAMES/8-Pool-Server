@@ -4,7 +4,7 @@
  * Correção definitiva para Android / Termux:
  * - perMessageDeflate: false (compatibilidade total com WebSocketPeer do Godot 4.8 no Android)
  * - TCP_NODELAY (resposta instantânea, zero atraso)
- * - HTTP healthcheck em http://127.0.0.1:9090 (permite testar no navegador do celular)
+ * - HTTP healthcheck em http://0.0.0.0:9090 (permite testar no navegador do celular)
  * - Salas aguardando o 2º jogador NÃO expiram por tempo (tempo ilimitado)
  * - Reconexão automática por token se o HOST minimizar o app
  */
@@ -17,7 +17,7 @@ const os = require('os');
 // ================= TROQUE O IP AQUI =================
 // 127.0.0.1  = só o próprio aparelho (teste local)
 // 192.168.x.x = IP Wi-Fi deste aparelho (outro celular consegue entrar)
-const IP_SERVIDOR = '127.0.0.1';
+const IP_SERVIDOR = '0.0.0.0';
 const PORTA_SERVIDOR = 9090;
 // ====================================================
 
